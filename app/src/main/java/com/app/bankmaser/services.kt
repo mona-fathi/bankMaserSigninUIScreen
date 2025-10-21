@@ -28,7 +28,7 @@ fun Services(imageId: Int, info: String, modifier: Modifier = Modifier,    onCli
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = modifier
-            .padding(15.dp)
+            .padding(5.dp)
 //            .clip(CircleShape)
             .clip(RoundedCornerShape(16.dp))
             .clickable(
