@@ -42,9 +42,13 @@ import androidx.compose.ui.text.withLink
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.lifecycle.lifecycleScope
 import com.app.bankmaser.ui.theme.BankMaserTheme
 import com.app.bankmaser.ui.theme.Red
 import com.app.bankmaser.utils.LocaleUtils.setLocale
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
     override fun attachBaseContext(newBase: Context) {
@@ -55,8 +59,17 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        val splashscreen = installSplashScreen()
+        var keepSplashScreen = true
         super.onCreate(savedInstanceState)
+        splashscreen.setKeepOnScreenCondition { keepSplashScreen }
+        lifecycleScope.launch {
+            delay(500)
+            keepSplashScreen = false
+        }
         enableEdgeToEdge()
+        window.requestFeature(android.view.Window.FEATURE_NO_TITLE)
+
         setContent {
             BankMaserTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
@@ -71,11 +84,9 @@ class MainActivity : ComponentActivity() {
 fun changeLanguage(context: Context, languageCode: String) {
     val newContext = setLocale(context, languageCode)
 
-    // نحفظ اللغة في SharedPreferences
     val prefs = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
     prefs.edit().putString("language", languageCode).apply()
 
-    // نحدّث الواجهة
     (context as? Activity)?.recreate()
 }
 
@@ -110,7 +121,7 @@ fun bankMaser(modifier: Modifier = Modifier) {
             Text(
                 text = stringResource(R.string.lang),
                 fontWeight = FontWeight.SemiBold,
-                fontSize = 25.sp,
+                fontSize = 20.sp,
                 color = Red,
                 modifier = Modifier
                     .padding(end = 8.dp)

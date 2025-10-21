@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.app.bankmaser.app-mergeDebugResources-45:/values-ar/values-ar.xml",
+            "outputFile": "com.app.bankmaser.app-mergeDebugResources-46:/values-ar/values-ar.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\monaf\\AndroidStudioProjects\\BankMaser\\app\\src\\main\\res\\values-ar\\Strings.xml",
+                    "source": "C:\\Users\\monaf\\bankMaserSigninUIScreen\\app\\src\\main\\res\\values-ar\\Strings.xml",
                     "from": {
                         "startLines": "1,12,13,7,10,2,5,9,11,6,4,8,3",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4",

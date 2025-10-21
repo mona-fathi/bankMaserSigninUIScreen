@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.app.bankmaser.app-mergeDebugResources-45:/values-bn/values-bn.xml",
+            "outputFile": "com.app.bankmaser.app-mergeDebugResources-46:/values-bn/values-bn.xml",
             "map": [
                 {
                     "source": "C:\\Users\\monaf\\.gradle\\caches\\8.13\\transforms\\f2a1857c6f88b0300d486cfbd79bc3ca\\transformed\\foundation-release\\res\\values-bn\\values-bn.xml",

@@ -24,4 +24,10 @@
     <string name="security_tips">security tips</string>
     <string name="username">Username</string>
     <style name="Theme.BankMaser" parent="android:Theme.Material.Light.NoActionBar"/>
+    <style name="Theme.BankMaser.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFFFFF</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/bank_maser_logo</item>
+        <item name="windowSplashScreenAnimationDuration">200</item>
+        <item name="postSplashScreenTheme">@style/Theme.BankMaser</item>
+    </style>
 </resources>

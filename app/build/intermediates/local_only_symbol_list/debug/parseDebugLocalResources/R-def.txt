@@ -10,6 +10,7 @@ color teal_700
 color white
 dimen services_font_size
 dimen text_size_small
+drawable bank_maser_logo
 drawable bm_icon
 drawable exchange_rate
 drawable ic_launcher_background
@@ -34,5 +35,6 @@ string password
 string security_tips
 string username
 style Theme.BankMaser
+style Theme.BankMaser.Splash
 xml backup_rules
 xml data_extraction_rules
