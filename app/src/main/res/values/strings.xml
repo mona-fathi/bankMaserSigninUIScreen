@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">BankMaser</string>
+    <string name="lang">العربية</string>
+    <string name="username">Username</string>
+    <string name="password">password</string>
+    <string name="login">Login</string>
+    <string name="our_product">our Product</string>
+    <string name="exchange_rate">exchange rate</string>
+    <string name="security_tips">security tips</string>
+    <string name="nearest_branch_or_atm">nearest branch or atm</string>
+    <string name="forget_username_password">Forget username/password?</string>
+    <string name="needhelp">NeedHelp?</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="enter_your_password">Enter your password</string>
+</resources>
