@@ -1,4 +1,4 @@
-package com.app.bankmaser
+package com.app.bankmaser.components
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -21,6 +21,7 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.app.bankmaser.R
 
 @Composable
 fun PasswordOutlinedTextField(

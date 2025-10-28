@@ -1,4 +1,4 @@
-package com.app.bankmaser
+package com.app.bankmaser.components
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -10,6 +10,7 @@ import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.app.bankmaser.R
 
 @Composable
 fun outlineTextField(hint: String,value:String,onValueChange:(String)->Unit,modifier: Modifier=Modifier) {

@@ -1,4 +1,4 @@
-package com.app.bankmaser
+package com.app.bankmaser.components
 
 import android.content.Context
 import android.widget.Toast
